@@ -47,11 +47,6 @@ weather-dashboard/
 ## 📸 Preview
 
 ![Weather Dashboard](preview.png)
-## 📸 Preview
-
-<img width="100%" src="https://via.placeholder.com/1200x600?text=Weather+Dashboard+Preview">
-
----
 
 ## 🎯 Future Improvements
 
